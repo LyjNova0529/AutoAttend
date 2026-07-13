@@ -1,0 +1,61 @@
+# ===== Qt / C++ =====
+
+# 编译输出
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.out
+
+# Qt 构建目录
+build-*/
+debug/
+release/
+
+# Qt 临时文件
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.autosave
+Makefile*
+.qmake.stash
+
+# Qt Creator
+*.qmlc
+*.jsc
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 运行时生成 =====
+face.db
+face.jpg
+./data/
+*.log
+
+# ===== 二进制依赖库（不应提交到仓库）=====
+AutoAttend1.0/SeetaFace/bin/*.dll
+AutoAttend1.0/SeetaFace/bin/*.exe
+AutoAttend1.0/SeetaFace/lib/*.a
+AutoAttend1.0/opencv452/
+AutoAttend1.0/TCP_UDP网络工具/
+
+# ===== 保留 SeetaFace 模型（通过 LFS 管理）=====
+!AutoAttend1.0/SeetaFace/bin/model/
